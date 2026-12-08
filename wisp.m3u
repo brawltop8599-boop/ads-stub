@@ -6383,8 +6383,6 @@ https://oo.zatak.workers.dev/stream/428?key=00
 https://oo.zatak.workers.dev/stream/442?key=00
 #EXTINF:-1 group-title="Россия",Megogo Sport HD
 https://oo.zatak.workers.dev/stream/443?key=00
-#EXTINF:-1 tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kinohit/picon.png" group-title="Мой.Тв",Кино/хит
-https://cdn.rostelekom-cdn.sbs/live/7A6UoL1hDyuFVBv5.m3u8
 #EXTINF:-1 tvg-id="fantastika" tvg-name="Фантастика" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/fantastika/picon.png" group-title="Мой.Тв",Фантастика
 https://cdn.rostelekom-cdn.sbs/live/cSJ1eNbd5-T1gSCE.m3u8
 #EXTINF:-1 tvg-id="premiera" tvg-name="Премьера" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/premiera/picon.png" group-title="Мой.Тв",Премьера
@@ -6407,6 +6405,8 @@ https://cdn.rostelekom-cdn.sbs/live/U_YuRR0fyZZVozu9.m3u8
 https://cdn.rostelekom-cdn.sbs/live/QXAjGz8t4ni91Mea.m3u8
 #EXTINF:-1 tvg-id="detektivy" tvg-name="Детективы" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/detektivy/picon.png" group-title="Мой.Тв",Детективы
 https://cdn.rostelekom-cdn.sbs/live/8_LF19dMyNmMo5EM.m3u8
+#EXTINF:-1 tvg-id="kinohit" tvg-name="Кинохит" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kinohit/picon.png" group-title="Мой.Тв",Кинохит
+https://cdn.rostelekom-cdn.sbs/live/7A6UoL1hDyuFVBv5.m3u8
 #EXTINF:-1 tvg-id="priklyucheniya" tvg-name="Приключения" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/priklyucheniya/picon.png" group-title="Мой.Тв",Приключения
 https://cdn.rostelekom-cdn.sbs/live/xooMPL8_uePROKWA.m3u8
 #EXTINF:-1 tvg-id="fentezi" tvg-name="Фэнтези" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/fentezi/picon.png" group-title="Мой.Тв",Фэнтези
@@ -6583,3 +6583,179 @@ https://cdn.rostelekom-cdn.sbs/live/-Tjd8NOzFwnIP4YM.m3u8
 https://cdn.rostelekom-cdn.sbs/live/uhgfCtXu1nBRFT5v.m3u8
 #EXTINF:-1 tvg-id="kadr-mir" tvg-name="Мир" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-mir/picon.png" group-title="Мой.Тв",Мир
 https://cdn.rostelekom-cdn.sbs/live/XgAyyKyq9WJlLd8S.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="KinoMix Юрич 2" tvg-logo="/picons/7a85dc95b9e203fc.png" group-title="Мой.Тв",KinoMix Юрич 2
+https://cdn.rostelekom-cdn.sbs/live/NG7sc6vfxnbA38Ps.m3u8
+#EXTINF:-1 tvg-id="3278" tvg-name="KION Хит" tvg-logo="/picons/b2014a44a9cdc72c.png" group-title="Мой.Тв",KION Хит
+https://cdn.rostelekom-cdn.sbs/live/TvtcFptE6TrbLLJp.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="VHS кино" tvg-logo="/picons/e6c06fb4a611b0f3.png" group-title="Мой.Тв",VHS кино
+https://cdn.rostelekom-cdn.sbs/live/yqkC1JXt9xqkBklw.m3u8
+#EXTINF:-1 tvg-id="viju-tv1000-novella" tvg-name="Viju TV1000 Новелла" tvg-logo="/picons/519dfc9e47d8aeab.png" group-title="Мой.Тв",Viju TV1000 Новелла
+https://cdn.rostelekom-cdn.sbs/live/5g8F6i-1LZ-rDNk0.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Бестселлер" tvg-logo="/picons/f5526374456b9398.png" group-title="Мой.Тв",Бестселлер
+https://cdn.rostelekom-cdn.sbs/live/tuJjd-wiq31tLKKL.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Видеокассета" tvg-logo="/picons/b59dd610d95414bd.png" group-title="Мой.Тв",Видеокассета
+https://cdn.rostelekom-cdn.sbs/live/mTMI0At4Mg7Z36Mx.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Властелин колец" tvg-logo="/picons/ded56054827f3bdb.png" group-title="Мой.Тв",Властелин колец
+https://cdn.rostelekom-cdn.sbs/live/2DN5-PmS7-oYBTg_.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Вселенная DC" tvg-logo="/picons/dfe1ff7eadc8c1bf.png" group-title="Мой.Тв",Вселенная DC
+https://cdn.rostelekom-cdn.sbs/live/DozNFlZrDdghRdO0.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Гарри Поттер" tvg-logo="/picons/1ca36b45af0604ae.png" group-title="Мой.Тв",Гарри Поттер
+https://cdn.rostelekom-cdn.sbs/live/CNCVSLvhWmKgOmVO.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Детектив" tvg-logo="/picons/93613d90099a875a.png" group-title="Мой.Тв",Детектив
+https://cdn.rostelekom-cdn.sbs/live/Wi3qqGi76vmJTO60.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Детективы каждый день" tvg-logo="/picons/b061769e73a00659.png" group-title="Мой.Тв",Детективы каждый день
+https://cdn.rostelekom-cdn.sbs/live/ChnMwYimTV16ECkm.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Документалки и шоу" tvg-logo="/picons/c44eb19a07b71c43.png" group-title="Мой.Тв",Документалки и шоу
+https://cdn.rostelekom-cdn.sbs/live/-vVGWJ9q8tvS-Xzo.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ЗОВ ТВ Red" tvg-logo="/picons/a9e72371a5dbc9b8.png" group-title="Мой.Тв",ЗОВ ТВ Red
+https://cdn.rostelekom-cdn.sbs/live/JVut9K40BDII3U0Y.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Золотая коллекция" tvg-logo="/picons/c239a53cb0780526.png" group-title="Мой.Тв",Золотая коллекция
+https://cdn.rostelekom-cdn.sbs/live/ciOToGDXnV_dvNN6.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Исторический HD" tvg-logo="/picons/64e4230f74434483.png" group-title="Мой.Тв",Исторический HD
+https://cdn.rostelekom-cdn.sbs/live/OAmt_sn9u_-9igwt.m3u8
+#EXTINF:-1 tvg-id="kino2-tviksel" tvg-name="Кино 2" tvg-logo="/picons/58716256b25f55fc.png" group-title="Мой.Тв",Кино 2
+https://cdn.rostelekom-cdn.sbs/live/gLRR0hvN3Q-TNgde.m3u8
+#EXTINF:-1 tvg-id="kinozelezo" tvg-name="Киножелезо" tvg-logo="/picons/d68ed206a63d7b44.png" group-title="Мой.Тв",Киножелезо
+https://cdn.rostelekom-cdn.sbs/live/to_Ox5SvzX9UoJi2.m3u8
+#EXTINF:-1 tvg-id="kino-i-zhizn" tvg-name="Кино и Жизнь" tvg-logo="/picons/d322ef211160a581.png" group-title="Мой.Тв",Кино и Жизнь
+https://cdn.rostelekom-cdn.sbs/live/o8SIqqdQs5N4D17P.m3u8
+#EXTINF:-1 tvg-id="kinolaffka" tvg-name="Кинолаффка" tvg-logo="/picons/0f6688f6ffd56fda.png" group-title="Мой.Тв",Кинолаффка
+https://cdn.rostelekom-cdn.sbs/live/HOgkzjaUWKhFC-a3.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Кладовая Фильмов" tvg-logo="/picons/ff9a059ed63d700c.png" group-title="Мой.Тв",Кладовая Фильмов
+https://cdn.rostelekom-cdn.sbs/live/bZeOLiF7G5L4iT9d.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Комедии" tvg-logo="/picons/ef876d662a7a3db3.png" group-title="Мой.Тв",Комедии
+https://cdn.rostelekom-cdn.sbs/live/colQUJtdi1ywHn9h.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Комедии 24/7" tvg-logo="/picons/86bdb5296f0b36e0.png" group-title="Мой.Тв",Комедии 24/7
+https://cdn.rostelekom-cdn.sbs/live/zXSgWJqkJ32_OLzk.m3u8
+#EXTINF:-1 tvg-id="3286" tvg-name="Криминальное HD" tvg-logo="/picons/d5a33cea70d5d35a.png" group-title="Мой.Тв",Криминальное HD
+https://cdn.rostelekom-cdn.sbs/live/gzF_MRCw6JqpFRjg.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Мосфильм" tvg-logo="/picons/61f39a35a9f0c777.png" group-title="Мой.Тв",Мосфильм
+https://cdn.rostelekom-cdn.sbs/live/f_uoGlL_rXv2Yrm7.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Назад в СССР" tvg-logo="/picons/851f71c215c609d0.png" group-title="Мой.Тв",Назад в СССР
+https://cdn.rostelekom-cdn.sbs/live/-8QTuHJHXECvkYtk.m3u8
+#EXTINF:-1 tvg-id="2135" tvg-name="Наше HD" tvg-logo="/picons/12cfa1373fd7c053.png" group-title="Мой.Тв",Наше HD
+https://cdn.rostelekom-cdn.sbs/live/qv_JH04lzON2bMNw.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Наше Аниме" tvg-logo="/picons/00980f59ea6eaac7.png" group-title="Мой.Тв",Наше Аниме
+https://cdn.rostelekom-cdn.sbs/live/q9fMb_wU_9OHP0A4.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="НТВ Первый Отдел" tvg-logo="/picons/75b77c341a713c6d.png" group-title="Мой.Тв",НТВ Первый Отдел
+https://cdn.rostelekom-cdn.sbs/live/YRswbtYIAZ-N5cBb.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="НТВ Пес" tvg-logo="/picons/f5f86f61604861f0.png" group-title="Мой.Тв",НТВ Пес
+https://cdn.rostelekom-cdn.sbs/live/OUbW0PApF-vKaKw0.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="НТВ Сериалы Балабол" tvg-logo="/picons/c108f0ee27c995e8.png" group-title="Мой.Тв",НТВ Сериалы Балабол
+https://cdn.rostelekom-cdn.sbs/live/tbvPdgW9p373ajJg.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="НТВ Сериалы Невский" tvg-logo="/picons/025346cb4f1517c4.png" group-title="Мой.Тв",НТВ Сериалы Невский
+https://cdn.rostelekom-cdn.sbs/live/kRuaaDiYmghCRXAq.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="НТВ Сериалы Пять минут тишины" tvg-logo="/picons/3ce7b290e6cf591f.png" group-title="Мой.Тв",НТВ Сериалы Пять минут тишины
+https://cdn.rostelekom-cdn.sbs/live/ZB0L52V5PMgo0Gza.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="НТВ Сериалы Шеф" tvg-logo="/picons/6911c6787fa3f4d8.png" group-title="Мой.Тв",НТВ Сериалы Шеф
+https://cdn.rostelekom-cdn.sbs/live/zUMojaXzz8u5v1i0.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="НТВ Скорая Помощь" tvg-logo="/picons/208f5e2dc7993e8a.png" group-title="Мой.Тв",НТВ Скорая Помощь
+https://cdn.rostelekom-cdn.sbs/live/w4CZtdetzMoOOWCB.m3u8
+#EXTINF:-1 tvg-id="ntv-sledstvie-veli" tvg-name="НТВ Следствие вели" tvg-logo="/picons/c09b0825281301fc.png" group-title="Мой.Тв",НТВ Следствие вели
+https://cdn.rostelekom-cdn.sbs/live/3PYbqsv387bIjDci.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Твой кинотеатр" tvg-logo="/picons/ce94d75486bc9b72.png" group-title="Мой.Тв",Твой кинотеатр
+https://cdn.rostelekom-cdn.sbs/live/xO9jXwReP12HCGtx.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ОсторожноМодерн2" tvg-logo="/picons/7087d2ab53168f83.png" group-title="Мой.Тв",ОсторожноМодерн2
+https://cdn.rostelekom-cdn.sbs/live/PCwPGFP3biTb5vXz.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Первый ряд" tvg-logo="/picons/195d0f279b2f0f39.png" group-title="Мой.Тв",Первый ряд
+https://cdn.rostelekom-cdn.sbs/live/GpaRlMEYMHumEnVI.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Рика и Морти" tvg-logo="/picons/5bc29e5eb46735f3.png" group-title="Мой.Тв",Рика и Морти
+https://cdn.rostelekom-cdn.sbs/live/pTBnPEXOJGIPZ1n_.m3u8
+#EXTINF:-1 tvg-id="roman" tvg-name="Роман" tvg-logo="/picons/034c8f5a55a3634c.png" group-title="Мой.Тв",Роман
+https://cdn.rostelekom-cdn.sbs/live/rRfPHGjdoW4RjHp9.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Сити Эдем Бирма Play" tvg-logo="/picons/d03a1a4f869a65d9.png" group-title="Мой.Тв",Сити Эдем Бирма Play
+https://cdn.rostelekom-cdn.sbs/live/IfqJ_GaHc-Aow9j9.m3u8
+#EXTINF:-1 tvg-id="cityedem-kinoazia" tvg-name="Сити Эдем - КиноАзия" tvg-logo="/picons/a099a51280634c23.png" group-title="Мой.Тв",Сити Эдем - КиноАзия
+https://cdn.rostelekom-cdn.sbs/live/fxtkPD_2lHR8c9Fu.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Сити Эдем - КиноАрт" tvg-logo="/picons/5b1873c140f1c4c4.png" group-title="Мой.Тв",Сити Эдем - КиноАрт
+https://cdn.rostelekom-cdn.sbs/live/_k6l6lBNWHJ78_AU.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Сити Эдем - КиноДетектив" tvg-logo="/picons/5987480ce5e58904.png" group-title="Мой.Тв",Сити Эдем - КиноДетектив
+https://cdn.rostelekom-cdn.sbs/live/iWVFxAjgNW7s6W_R.m3u8
+#EXTINF:-1 tvg-id="cityedem-kinosem" tvg-name="Сити Эдем — Киносемья" tvg-logo="/picons/913a23466d63c17a.png" group-title="Мой.Тв",Сити Эдем — Киносемья
+https://cdn.rostelekom-cdn.sbs/live/-q6m7xcNJ38oJKiY.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Сити Эдем - КиноФантастика" tvg-logo="/picons/699d24f82fd15575.png" group-title="Мой.Тв",Сити Эдем - КиноФантастика
+https://cdn.rostelekom-cdn.sbs/live/4Tva56-JSzYqHCM8.m3u8
+#EXTINF:-1 tvg-id="smotrim-100-klassika" tvg-name="Смотрим 100% Классика" tvg-logo="/picons/e294c456c33448ca.png" group-title="Мой.Тв",Смотрим 100% Классика
+https://cdn.rostelekom-cdn.sbs/live/Kv4bpCYUlvCM5hm6.m3u8
+#EXTINF:-1 tvg-id="smotrim-100-prazdnik" tvg-name="Смотрим 100% Праздник" tvg-logo="/picons/622cf69c3fa15e8b.png" group-title="Мой.Тв",Смотрим 100% Праздник
+https://cdn.rostelekom-cdn.sbs/live/0QcfNBrDqQusZqlM.m3u8
+#EXTINF:-1 tvg-id="smotrim-100-fakty" tvg-name="Смотрим 100% Факты" tvg-logo="/picons/ee645d557c35b204.png" group-title="Мой.Тв",Смотрим 100% Факты
+https://cdn.rostelekom-cdn.sbs/live/tNaXk1k_QkgPz_yF.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Тоха Киноман" tvg-logo="/picons/5cc3ae350896a8bc.png" group-title="Мой.Тв",Тоха Киноман
+https://cdn.rostelekom-cdn.sbs/live/jzHsK6WrMbA6HKam.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Ужасы HD" tvg-logo="/picons/1ab30cc1442ce4a4.png" group-title="Мой.Тв",Ужасы HD
+https://cdn.rostelekom-cdn.sbs/live/cU9lZ8tk453K74Z0.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="У края бездны" tvg-logo="/picons/2170093ca5e76878.png" group-title="Мой.Тв",У края бездны
+https://cdn.rostelekom-cdn.sbs/live/dKNzfUD-pWcZl4Ht.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Фильмач" tvg-logo="/picons/2ee024072e13ff97.png" group-title="Мой.Тв",Фильмач
+https://cdn.rostelekom-cdn.sbs/live/VOa4wjjtc4tVFPjU.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Фильмоскоп" tvg-logo="/picons/b2d680990b1990e4.png" group-title="Мой.Тв",Фильмоскоп
+https://cdn.rostelekom-cdn.sbs/live/3M8lH20teNWm4XzK.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Фильмы для вас" tvg-logo="/picons/105cc0f03e8aa0e6.png" group-title="Мой.Тв",Фильмы для вас
+https://cdn.rostelekom-cdn.sbs/live/ZI8dkdGlqO9g_6nF.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Фильмы сериалы трансляции" tvg-logo="/picons/cf28f9d1a72f309f.png" group-title="Мой.Тв",Фильмы сериалы трансляции
+https://cdn.rostelekom-cdn.sbs/live/MJxL5iRN1UDr9ihf.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Фильмы у Максима" tvg-logo="/picons/7983fba5a035e8c7.png" group-title="Мой.Тв",Фильмы у Максима
+https://cdn.rostelekom-cdn.sbs/live/ESuY66iBFgR-1XdV.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Сити Эдем Play" tvg-logo="/picons/fc47af44c2168496.png" group-title="Мой.Тв",Сити Эдем Play
+https://cdn.rostelekom-cdn.sbs/live/Qar90l5xtchd2vvB.m3u8
+#EXTINF:-1 tvg-id="minimax-prikluchenija" tvg-name="Минимакс Приключения HD" tvg-logo="/picons/e9eac7abc5f29c16.png" group-title="Мой.Тв",Минимакс Приключения HD
+https://cdn.rostelekom-cdn.sbs/live/ra7RrKh7jzKqVe-H.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="SeleCaoTV Сериалы" tvg-logo="/picons/b0f702d7797be125.png" group-title="Мой.Тв",SeleCaoTV Сериалы
+https://cdn.rostelekom-cdn.sbs/live/lJwPi3E3z78Qulsk.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="SeleCaoTV Фильмы" tvg-logo="/picons/bbb204330049ec82.png" group-title="Мой.Тв",SeleCaoTV Фильмы
+https://cdn.rostelekom-cdn.sbs/live/D-Xy6jHvSISHGpad.m3u8
+#EXTINF:-1 tvg-id="3:14230" tvg-name="VF Гарри Поттер" tvg-logo="/picons/cd9dce4eed7cae3b.png" group-title="Мой.Тв",VF Гарри Поттер
+https://cdn.rostelekom-cdn.sbs/live/GHtDSLAuFxNb9HSU.m3u8
+#EXTINF:-1 tvg-id="Время:далекоеиблизкое.ru" tvg-name="Время: далекое и близкое" tvg-logo="/picons/4329e4413ae7e0e6.png" group-title="Мой.Тв",Время: далекое и близкое
+https://cdn.rostelekom-cdn.sbs/live/78zEYJkfEi_7_qnI.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Вселенная Звездных Войн" tvg-logo="/picons/a95d9962799c7287.png" group-title="Мой.Тв",Вселенная Звездных Войн
+https://cdn.rostelekom-cdn.sbs/live/8ywVxTnruyKo23-O.m3u8
+#EXTINF:-1 tvg-id="detekt-kd" tvg-name="Детективы КД" tvg-logo="/picons/fc86790f92c81464.png" group-title="Мой.Тв",Детективы КД
+https://cdn.rostelekom-cdn.sbs/live/QKfLrTFUsd0mUmqI.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Документалка 8" tvg-logo="/picons/75745ed997554667.png" group-title="Мой.Тв",Документалка 8
+https://cdn.rostelekom-cdn.sbs/live/X--w3jt5LCkzi3Ep.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Кинозалы 37 FilmOFF" tvg-logo="/picons/10e661ac2c42646d.png" group-title="Мой.Тв",Кинозалы 37 FilmOFF
+https://cdn.rostelekom-cdn.sbs/live/dlC7X9hU9zOzXhR_.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Кинозалы 39" tvg-logo="/picons/9a33ee298bae5463.png" group-title="Мой.Тв",Кинозалы 39
+https://cdn.rostelekom-cdn.sbs/live/XGHD0UJ_DbKUSlF2.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Кинозалы 41" tvg-logo="/picons/26bf210721cfadea.png" group-title="Мой.Тв",Кинозалы 41
+https://cdn.rostelekom-cdn.sbs/live/3zh0pwn-sjD7nPoI.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Кинорейс SD" tvg-logo="/picons/05cdce8e27f817d2.png" group-title="Мой.Тв",Кинорейс SD
+https://cdn.rostelekom-cdn.sbs/live/wadZ96euM17hHEey.m3u8
+#EXTINF:-1 tvg-id="8:3118" tvg-name="КиноСезон HD" tvg-logo="/picons/70e0b8f956d311f9.png" group-title="Мой.Тв",КиноСезон HD
+https://cdn.rostelekom-cdn.sbs/live/bY3xa1ZkinHlqSl3.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Культ Медиа" tvg-logo="/picons/da56d5f8ad25f8b5.png" group-title="Мой.Тв",Культ Медиа
+https://cdn.rostelekom-cdn.sbs/live/ADRTVPEjPL4B5IYm.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Смотрим Любовь" tvg-logo="/picons/6d0c40bd8788275f.png" group-title="Мой.Тв",Смотрим Любовь
+https://cdn.rostelekom-cdn.sbs/live/uBMYADFZM0TCG3Ud.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Сов.Ком" tvg-logo="/picons/0017d84131eb0f81.png" group-title="Мой.Тв",Сов.Ком
+https://cdn.rostelekom-cdn.sbs/live/gKVo9f4hZ7THDLdF.m3u8
+#EXTINF:-1 tvg-id="1821" tvg-name="1HD" tvg-logo="/picons/86dce7d8a7c3c998.png" group-title="Мой.Тв",1HD
+https://cdn.rostelekom-cdn.sbs/live/z8ym130SFgcPl3-q.m3u8
+#EXTINF:-1 tvg-id="300160" tvg-name="DetectiveJam" tvg-logo="/picons/5e6a02efa6b5ed39.png" group-title="Мой.Тв",DetectiveJam
+https://cdn.rostelekom-cdn.sbs/live/o8U-j3LgQRyKqFK1.m3u8
+#EXTINF:-1 tvg-id="300163" tvg-name="EPIC" tvg-logo="/picons/a65889fd77aba441.png" group-title="Мой.Тв",EPIC
+https://cdn.rostelekom-cdn.sbs/live/RoSt3ZFQnQOIrcdm.m3u8
+#EXTINF:-1 tvg-id="300161" tvg-name="FamilyJam" tvg-logo="/picons/843d8c9642d61076.png" group-title="Мой.Тв",FamilyJam
+https://cdn.rostelekom-cdn.sbs/live/Xx2MCHK9NswxZQkf.m3u8
+#EXTINF:-1 tvg-id="8:1477" tvg-name="Fashion One HD" tvg-logo="/picons/f651284027d5dea3.png" group-title="Мой.Тв",Fashion One HD
+https://cdn.rostelekom-cdn.sbs/live/SP4uP5EbfRUHYLQ4.m3u8
+#EXTINF:-1 tvg-id="2:415" tvg-name="HD Life" tvg-logo="/picons/c249f317ef365029.png" group-title="Мой.Тв",HD Life
+https://cdn.rostelekom-cdn.sbs/live/qocMaLbvXnY6hhwi.m3u8
+#EXTINF:-1 tvg-id="3:31923" tvg-name="Первый Российский Национальный канал HD" tvg-logo="/picons/acfe025432d046da.png" group-title="Мой.Тв",Первый Российский Национальный канал HD
+https://cdn.rostelekom-cdn.sbs/live/fusxQz099qivazcC.m3u8
+#EXTINF:-1 tvg-id="smotrim-100-lubov" tvg-name="Смотрим 100% Любовь" tvg-logo="/picons/9404ebac2a4d44c6.png" group-title="Мой.Тв",Смотрим 100% Любовь
+https://cdn.rostelekom-cdn.sbs/live/kQRkEwOvRLSnsiO4.m3u8
+#EXTINF:-1 tvg-id="smotrim-100-muzhskoe" tvg-name="Смотрим 100% Мужское" tvg-logo="/picons/40f7519a4fa8d5f3.png" group-title="Мой.Тв",Смотрим 100% Мужское
+https://cdn.rostelekom-cdn.sbs/live/fSZC41X2iLq-zjJt.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Среда HD" tvg-logo="https://cdn.rostelekom-cdn.sbs/picons/6ea34c438ee7f582.png" group-title="Мой.Тв",Среда HD
+https://cdn.rostelekom-cdn.sbs/live/-E8F4fdUi6FqLDQo.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Среда" tvg-logo="https://cdn.rostelekom-cdn.sbs/picons/7ce4ded0cef023c4.png" group-title="Мой.Тв",Среда
+https://cdn.rostelekom-cdn.sbs/live/ODH2vQudj3aBLy1f.m3u8
+#EXTINF:-1 tvg-id="Ключ.ru" tvg-name="Ключ HD" tvg-logo="https://cdn.rostelekom-cdn.sbs/picons/9badbfbb1682859d.png" group-title="Мой.Тв",Ключ HD
+https://cdn.rostelekom-cdn.sbs/live/ChfJw49yteyGNEuZ.m3u8
+#EXTINF:-1 tvg-id="Ключ.ru" tvg-name="Ключ" tvg-logo="https://cdn.rostelekom-cdn.sbs/picons/d51ff42e601eba27.png" group-title="Мой.Тв",Ключ
+https://cdn.rostelekom-cdn.sbs/live/9ePE8RM0IH0VZhp0.m3u8
+#EXTINF:-1 tvg-id="start-world" tvg-name="START World HD" tvg-logo="https://cdn.rostelekom-cdn.sbs/picons/bc3aff82060486e7.png" group-title="Мой.Тв",START World HD
+https://cdn.rostelekom-cdn.sbs/live/_Qe8PhSzmL-Q9YLF.m3u8
